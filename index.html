@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sheraz Jan - SEO & GMB Specialist</title>
+
+  <!-- Tailwind assumed -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-white text-gray-900">
+
+<main>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden py-20 px-6">
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-widest text-blue-600">
+          SEO & GMB Specialist
+        </p>
+
+        <h1 class="text-5xl font-bold mt-4">
+          Sheraz <span class="text-blue-600">Jan</span>
+        </h1>
+
+        <p class="mt-5 text-xl text-gray-600">
+          I turn Google into your best salesman — ranking websites that
+          <span id="typewriter" class="font-semibold text-black"></span>
+        </p>
+
+        <div class="mt-6 text-sm text-gray-500 flex gap-4 flex-wrap">
+          <span>📍 Pakistan · Remote worldwide</span>
+          <span>• 3+ years experience</span>
+          <span>⭐ 5.0 client rating</span>
+        </div>
+
+        <div class="mt-8 flex gap-4">
+          <button class="bg-blue-600 text-white px-6 py-3 rounded-lg">
+            Get in touch
+          </button>
+          <button class="border px-6 py-3 rounded-lg">
+            LinkedIn
+          </button>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <img src="avatar.jpg" class="rounded-full w-64 h-64 object-cover border" />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="py-16 px-6 max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+
+    <div>
+      <h2 class="text-3xl font-bold text-blue-600">3+</h2>
+      <p class="text-gray-500">Years in SEO</p>
+    </div>
+
+    <div>
+      <h2 class="text-3xl font-bold text-blue-600">20+</h2>
+      <p class="text-gray-500">Projects Optimized</p>
+    </div>
+
+    <div>
+      <h2 class="text-3xl font-bold text-blue-600">4</h2>
+      <p class="text-gray-500">Months to Rank</p>
+    </div>
+
+    <div>
+      <h2 class="text-3xl font-bold text-blue-600">100%</h2>
+      <p class="text-gray-500">Dedication</p>
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section class="py-16 px-6 max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold">About</h2>
+
+    <p class="mt-4 text-gray-600 leading-relaxed">
+      I’m Sheraz — an SEO specialist obsessed with rankings, organic traffic, and performance.
+      I’ve been working in SEO for 3+ years across real projects and real clients.
+    </p>
+
+    <p class="mt-4 text-gray-600">
+      My job: make Google trust your website.
+    </p>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="py-16 px-6 max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold mb-8">Experience</h2>
+
+    <div class="space-y-6">
+
+      <div class="border p-6 rounded-lg">
+        <h3 class="font-bold">On-Page SEO Specialist</h3>
+        <p class="text-blue-600">Nest Nepal</p>
+        <p class="text-gray-500 mt-2">Jun 2023 — Oct 2024</p>
+        <p class="mt-2 text-gray-600">
+          Technical audits, schema, and on-page optimization.
+        </p>
+      </div>
+
+      <div class="border p-6 rounded-lg">
+        <h3 class="font-bold">Local Business Manager</h3>
+        <p class="text-blue-600">Annapolis Taxi Services</p>
+        <p class="text-gray-500 mt-2">2022 — 2024</p>
+        <p class="mt-2 text-gray-600">
+          Full SEO + Google Business Profile optimization.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 px-6 text-center bg-gray-100">
+    <h2 class="text-3xl font-bold">
+      Let’s turn your traffic into real growth
+    </h2>
+
+    <p class="mt-4 text-gray-600">
+      Let’s build something that ranks and converts.
+    </p>
+
+    <button class="mt-6 bg-blue-600 text-white px-8 py-3 rounded-lg">
+      Start a conversation
+    </button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-8 text-center text-gray-500 text-sm">
+    © 2026 Sheraz Jan · SEO & GMB Expert
+  </footer>
+
+</main>
+
+<!-- TYPEWRITER JS -->
+<script>
+  const words = ["attracts", "converts", "scales"];
+  let i = 0;
+  let j = 0;
+  let current = "";
+  let isDeleting = false;
+
+  function type() {
+    const el = document.getElementById("typewriter");
+    const word = words[i];
+
+    if (isDeleting) {
+      current = word.substring(0, j--);
+    } else {
+      current = word.substring(0, j++);
+    }
+
+    el.textContent = current;
+
+    if (!isDeleting && j === word.length) {
+      isDeleting = true;
+      setTimeout(type, 1000);
+      return;
+    }
+
+    if (isDeleting && j === 0) {
+      isDeleting = false;
+      i = (i + 1) % words.length;
+    }
+
+    setTimeout(type, isDeleting ? 60 : 120);
+  }
+
+  type();
+</script>
+
+</body>
+</html>
